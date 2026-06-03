@@ -1,0 +1,165 @@
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.info {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+
+.image {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    background-color: #f3f4f6;
+}
+
+.name {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+.district {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-text);
+    padding: 0.5rem 0;
+}
+
+.contact {
+    padding: 0.5rem 0;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text);
+}
+
+.contactDetails {
+    padding: 0.6rem;
+    background-color: var(--color-background-dark);
+    border-radius: 0.5rem;
+}
+
+.contactDetails:last-of-type {
+    margin: 0.5rem 0 1rem;
+}
+
+.detail {
+    font-weight: 600;
+    color: var(--color-blue-light);
+}
+
+.about {
+    padding: 0.5rem 0;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text);
+}
+
+.description {
+    font-size: 0.875rem;
+    color: var(--color-text);
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.camps {
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.title {
+    color: var(--color-text);
+}
+
+.campList {
+    list-style: none;
+    padding: 0;
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+}
+
+.campItem {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.9375rem;
+    color: #0f172a;
+    background-color: rgba(8, 145, 178, 0.06);
+    border: 1px solid rgba(13, 59, 102, 0.12);
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.6rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.campItem:hover {
+    background-color: rgba(8, 145, 178, 0.12);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(8, 145, 178, 0.12);
+}
+
+.campItemDisabled {
+    font-size: 0.875rem;
+    color: var(--color-text);
+    opacity: 0.8;
+}
+
+.campName {
+    font-weight: 600;
+}
+
+.campYear {
+    color: #64748b;
+}
+
+.loadingDot {
+    margin-left: auto;
+    color: #64748b;
+}
+
+.actionBar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.adminButton,
+.deleteButton {
+    border-radius: 0.75rem;
+    padding: 0.55rem 1rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.adminButton {
+    background-color: rgba(8, 145, 178, 0.1);
+    color: #0d3b66;
+    box-shadow: 0 1px 4px rgba(8, 145, 178, 0.15);
+}
+
+.adminButton:hover {
+    background-color: rgba(8, 145, 178, 0.2);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 10px rgba(8, 145, 178, 0.25);
+}
+
+.deleteButton {
+    background-color: var(--color-danger);
+    color: white;
+    box-shadow: 0 2px 8px rgba(220, 38, 38, 0.25);
+}
+
+.deleteButton:hover {
+    background-color: var(--color-danger-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(220, 38, 38, 0.35);
+}

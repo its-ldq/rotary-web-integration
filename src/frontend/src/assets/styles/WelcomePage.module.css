@@ -1,0 +1,482 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+.topHeader {
+  background-color: #0d3b66;
+  padding: 1rem 2rem;
+  margin: -1.25rem -1.25rem 1.5rem -1.25rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.logoContainer:hover {
+  opacity: 0.9;
+}
+
+.logoImage {
+  width: 60px;
+  height: 60px;
+}
+
+.logoText {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+}
+
+.logoHighlight {
+  color: #facc15;
+}
+
+.header {
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0d3b66;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid rgba(13, 59, 102, 0.12);
+}
+
+.tab {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #64748b;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab:hover {
+  color: #0d3b66;
+}
+
+.tabActive {
+  color: #0d3b66;
+  border-bottom-color: #facc15;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.topControls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.districtFilter {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.districtLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.districtSelect {
+  border-radius: 0.5rem;
+  border: 2px solid rgba(13, 59, 102, 0.2);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9375rem;
+  min-width: 250px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.districtSelect:hover {
+  border-color: #0d3b66;
+}
+
+.districtSelect:focus {
+  border-color: #facc15;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.2);
+}
+
+.accessCodeInput {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.accessCodeField {
+  border-radius: 0.5rem;
+  border: 2px solid rgba(13, 59, 102, 0.2);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  min-width: 200px;
+  transition: all 0.2s ease;
+}
+
+.accessCodeField:focus {
+  border-color: #facc15;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.2);
+}
+
+.clearButton {
+  padding: 0.5rem 1rem;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.clearButton:hover {
+  background: #dc2626;
+}
+
+.districtInfo {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #0ea5e9;
+}
+
+.districtText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.districtBadge {
+  margin: 0;
+  color: #0c4a6e;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.districtDescription {
+  margin: 0;
+  color: #0c4a6e;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+.districtInfo p {
+  margin: 0;
+  color: #0c4a6e;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.districtInfo strong {
+  font-weight: 700;
+  color: #075985;
+}
+
+.searchInput {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(13, 59, 102, 0.12);
+  padding: 0.75rem 1rem;
+  font-size: 0.9375rem;
+}
+
+.showLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  color: #374151;
+}
+
+.pageSize {
+  border-radius: 0.5rem;
+  border: 1px solid rgba(13, 59, 102, 0.12);
+  padding: 0.375rem 0.5rem;
+  font-size: 0.9375rem;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.yearSection {
+  margin-bottom: 2rem;
+}
+
+.yearSelector {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(13, 59, 102, 0.08);
+  transition: all 0.3s ease;
+}
+
+.yearSelector:hover {
+  box-shadow: 0 6px 16px rgba(13, 59, 102, 0.12);
+  transform: translateY(-1px);
+}
+
+.yearLabel {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0d3b66;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.yearDropdown {
+  flex: 1;
+  max-width: 150px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #0d3b66;
+  background: white;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%230d3b66' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  padding-right: 2.5rem;
+}
+
+.yearDropdown:hover {
+  border-color: #0d3b66;
+  box-shadow: 0 2px 8px rgba(13, 59, 102, 0.1);
+}
+
+.yearDropdown:focus {
+  border-color: #facc15;
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.2);
+}
+
+.yearDropdown option {
+  padding: 0.5rem;
+  background: white;
+  color: #0d3b66;
+  font-weight: 500;
+}
+
+.yearTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0d3b66;
+  margin-bottom: 0.75rem;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.thead {
+  background-color: #f8fafc;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.thead tr th {
+  padding: 0.875rem;
+  text-align: left;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0d3b66;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+}
+
+.thNum { width: 3rem; text-align: center; }
+.thName { min-width: 120px; }
+.thCountry { min-width: 120px; }
+.thAge { min-width: 70px; white-space: nowrap; text-align: left; }
+.thPrice { min-width: 90px; }
+.thDate { min-width: 180px; }
+.thDesc { min-width: 150px; }
+
+.sortIcon {
+  display: inline-block;
+  margin-left: 0.25rem;
+  font-size: 0.75rem;
+  color: #64748b;
+  vertical-align: middle;
+}
+
+.rowNonClickable {
+  border-bottom: 1px solid #e2e8f0;
+  transition: background-color 0.15s ease;
+}
+
+.rowNonClickable:hover {
+  background-color: #f8fafc;
+}
+
+.tdNum,
+.tdName,
+.tdCountry,
+.tdAge,
+.tdPrice,
+.tdDate,
+.tdDesc {
+  padding: 0.75rem 0.875rem;
+  font-size: 0.875rem;
+  color: #0f172a;
+}
+
+.tdNum { text-align: center; font-weight: 600; }
+.tdName { font-weight: 600; color: #0d3b66; }
+.tdPrice { color: #059669; font-weight: 600; }
+.tdDesc { color: #64748b; max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.paginationInfo {
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.paginationButtons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.pageButton {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgba(13, 59, 102, 0.12);
+  border-radius: 0.5rem;
+  background-color: white;
+  color: #0d3b66;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pageButton:hover:not(:disabled) {
+  background-color: #f8fafc;
+  border-color: #0d3b66;
+}
+
+.pageButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pageNumber {
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+  color: #0d3b66;
+}
+
+.info {
+  color: #374151;
+  padding: 1rem;
+}
+
+.error {
+  padding: 0.75rem;
+  border: 1px solid #ef4444;
+  color: #b91c1c;
+  border-radius: 0.5rem;
+}
+
+.loginButton {
+  padding: 0.625rem 1.5rem;
+  background: linear-gradient(135deg, #facc15 0%, #fbbf24 100%);
+  color: #0d3b66;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(250, 204, 21, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.loginButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(250, 204, 21, 0.4);
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+.loginButton:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(250, 204, 21, 0.3);
+}

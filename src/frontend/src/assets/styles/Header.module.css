@@ -1,0 +1,188 @@
+.header {
+    background-color: white;
+    box-shadow: var(--box-shadow);
+    width: 100%;
+}
+
+.container {
+    max-width: 75%;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+
+.image {
+    height: 3rem;
+    width: 3rem;
+}
+
+.text {
+    color: var(--color-blue-dark);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.text span {
+    color: var(--color-yellow);
+}
+
+/* User container with dropdown support */
+.userContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Menu button - styled like a proper button */
+.menuButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.6rem 1rem;
+    background-color: #f3f4f6;
+    border: 1px solid var(--color-border);
+    border-radius: 0.6rem;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-text);
+    font-size: 0.95rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+}
+
+.menuButton:hover {
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.menuButton:focus {
+    outline: none;
+    border-color: var(--color-blue-light);
+}
+
+/* Welcome text truncation */
+.welcomeText {
+    display: inline-block;
+    max-width: 180px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+/* Caret/arrow icon */
+.caret {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    transition: transform 0.2s ease;
+    display: inline-block;
+}
+
+.menuButton[aria-expanded="true"] .caret {
+    transform: rotate(180deg);
+}
+
+/* Dropdown menu list */
+.menuList {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 0.6rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    list-style: none;
+    padding: 0.5rem 0;
+    min-width: 240px;
+    z-index: 1200;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Menu items */
+.menuItem {
+    padding: 0.75rem 1.2rem;
+    cursor: pointer;
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 0.95rem;
+    background: transparent;
+    border: none;
+    width: 100%;
+    text-align: left;
+    display: block;
+    transition: background-color 0.15s ease;
+    border-left: 3px solid transparent;
+}
+
+.menuItem:hover {
+    background-color: #f9fafb;
+    border-left-color: var(--color-blue-light);
+}
+
+.menuItem:active {
+    background-color: #f3f4f6;
+}
+
+/* Legacy welcome button (if still used elsewhere) */
+.welcome {
+    background: none;
+    border: none;
+    color: var(--color-text);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.5rem;
+}
+
+.welcome:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+/* Divider (optional) */
+.menuDivider {
+    border: none;
+    height: 1px;
+    background: var(--color-border);
+    margin: 0.5rem 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        max-width: 95%;
+        padding: 0.75rem;
+    }
+
+    .welcomeText {
+        max-width: 100px;
+        font-size: 0.85rem;
+    }
+
+    .menuButton {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .menuList {
+        min-width: 200px;
+    }
+
+    .menuItem {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+}

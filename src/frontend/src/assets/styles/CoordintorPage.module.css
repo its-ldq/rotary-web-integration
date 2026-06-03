@@ -1,0 +1,111 @@
+.container {
+    width: 100%;
+    background: linear-gradient(180deg, rgba(240, 248, 255, 0.4) 0%, rgba(255, 255, 255, 0.8) 100%);
+    padding: 2.5rem 0 3rem 0;
+}
+
+.title {
+    font-size: 2.125rem;
+    color: #0d3b66;
+    padding-bottom: 0.75rem;
+    border-bottom: 3px solid #f9c74f;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.pageTitle {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #0d3b66;
+}
+
+.searchWrapper {
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 0.5rem;
+}
+
+.searchInput {
+    border: 1px solid rgba(13, 59, 102, 0.12);
+    padding: 0.875rem 1.125rem;
+    border-radius: 0.75rem;
+    width: 100%;
+    min-width: 300px;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #1f2937;
+    font-size: 0.95rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    transition: all 0.2s ease;
+}
+
+.searchInput::placeholder {
+    color: #9ca3af;
+}
+
+.searchInput:focus {
+    border-color: #0891b2;
+    box-shadow: 0 4px 12px rgba(8, 145, 178, 0.1);
+    background-color: white;
+}
+
+.section {
+    width: 100%;
+    margin-top: 2rem;
+    padding: 0.5rem 0;
+}
+
+.coordinatorListWrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+@media (max-width: 1300px) {
+    .coordinatorListWrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 850px) {
+    .coordinatorListWrapper {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;        /* spacing between cards (horizontal + vertical) */
+    align-items: start; /* align cells to top to avoid overlap */
+}
+
+@media (max-width: 1300px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 850px) {
+    .grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* @media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1280px) {
+    .gridContainer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+} */
+
+.error {
+    color: #dc2626;
+}

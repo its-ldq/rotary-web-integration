@@ -1,0 +1,278 @@
+.container {
+    width: 100%;
+}
+
+.yearSelector {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(13, 59, 102, 0.08);
+    transition: all 0.3s ease;
+}
+
+.yearSelector:hover {
+    box-shadow: 0 6px 16px rgba(13, 59, 102, 0.12);
+    transform: translateY(-1px);
+}
+
+.yearLabel {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #0d3b66;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.yearDropdown {
+    flex: 1;
+    max-width: 150px;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #0d3b66;
+    background: white;
+    border: 2px solid #e1e8ed;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    outline: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%230d3b66' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    padding-right: 2.5rem;
+}
+
+.yearDropdown:hover {
+    border-color: #0d3b66;
+    box-shadow: 0 2px 8px rgba(13, 59, 102, 0.1);
+}
+
+.yearDropdown:focus {
+    border-color: #facc15;
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.2);
+}
+
+.yearDropdown option {
+    padding: 0.5rem;
+    background: white;
+    color: #0d3b66;
+    font-weight: 500;
+}
+
+.title {
+    font-size: 2rem;
+    color: var(--color-blue-dark);
+    margin: 0;
+}
+
+.topBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.topControls {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.searchInput {
+    border: 1px solid var(--color-border);
+    padding: 0.6rem 1rem;
+    border-radius: 0.5rem;
+    min-width: 250px;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.searchInput:focus {
+    border-color: var(--color-border-focus);
+    box-shadow: 0 0 0 3px rgba(1, 159, 203, 0.1);
+}
+
+.showLabel {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+}
+
+.pageSize {
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.4rem;
+    border: 1px solid var(--color-border);
+    background: white;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.tableSection {
+    background: white;
+    border-radius: 0.75rem;
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+}
+
+.tableWrapper {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.thead {
+    background: #f0f4f8;
+    border-bottom: 2px solid var(--color-border);
+}
+
+.thead tr th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    user-select: none;
+    cursor: pointer;
+    transition: background-color 0.12s ease;
+}
+
+.thead tr th:hover {
+    background: #e8ecf0;
+}
+
+.thNum {
+    width: 50px;
+    text-align: center;
+    cursor: default;
+}
+
+.thNum:hover {
+    background: #f0f4f8;
+}
+
+.thName {
+    min-width: 150px;
+}
+
+.thCountry {
+    width: 120px;
+}
+
+.thAge {
+    min-width: 96px;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.thAge:hover {
+    background: #f0f4f8;
+}
+
+.thPrice {
+    width: 110px;
+    text-align: right;
+}
+
+.thDate {
+    width: 160px;
+}
+
+.thDesc {
+    min-width: 300px;
+    cursor: default;
+}
+
+.thDesc:hover {
+    background: #f0f4f8;
+}
+
+.sortIcon {
+    font-size: 0.75rem;
+    margin-left: 0.35rem;
+    opacity: 0.6;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.row {
+    border-bottom: 1px solid var(--color-border);
+    transition: background-color 0.12s ease;
+    cursor: pointer;
+}
+
+.row:hover {
+    background-color: #f9fbfc;
+}
+
+.row td {
+    padding: 1rem;
+}
+
+.tdNum {
+    text-align: center;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+.tdName {
+    font-weight: 600;
+    color: var(--color-blue-dark);
+}
+
+.tdCountry {
+    color: var(--color-text);
+}
+
+.tdAge {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.tdPrice {
+    text-align: right;
+    font-weight: 600;
+    color: var(--color-green);
+}
+
+.tdDate {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+.tdDesc {
+    color: var(--color-text);
+    font-size: 0.9rem;
+    max-width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.info {
+    padding: 2rem;
+    text-align: center;
+    color: var(--color-text-muted);
+    background: #fafbfc;
+}
+
+.error {
+    padding: 2rem;
+    text-align: center;
+    color: var(--color-danger);
+    background: #fef3f2;
+}
